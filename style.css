@@ -256,6 +256,8 @@ header.scrolled {
 .banner-violet { background: linear-gradient(135deg, #6366f1, #0ea5e9); }
 .banner-cyan   { background: linear-gradient(135deg, #0891b2, #10b981); }
 .banner-amber  { background: linear-gradient(135deg, #f59e0b, #ef4444); }
+.banner-indigo { background: linear-gradient(135deg, #4f46e5, #1e293b); }
+.banner-teal   { background: linear-gradient(135deg, #14b8a6, #3b82f6); }
 
 .project-body { padding: 24px; display: flex; flex-direction: column; flex: 1; gap: 12px; }
 .project-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }

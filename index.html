@@ -32,7 +32,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="stylesheet" href="style.css?v=4">
 
     <!-- Kayıtlı tema tercihini sayfa çizilmeden önce uygula (yanıp sönmeyi önler) -->
     <script>
@@ -163,7 +163,7 @@
                         <div class="card timeline-card">
                             <div class="timeline-top">
                                 <h3 class="lang-text" data-key="uni_isim">Samsun Üniversitesi</h3>
-                                <span class="date mono lang-text" data-key="uni_tarih">2022 – Devam ediyor</span>
+                                <span class="date mono lang-text" data-key="uni_tarih">2024 – Devam ediyor</span>
                             </div>
                             <p class="muted lang-text" data-key="uni_bolum">Yazılım Mühendisliği · Lisans, 3. sınıf</p>
                             <div class="chips small">
@@ -171,6 +171,7 @@
                                 <span class="chip lang-text" data-key="ders_2">Nesne Yönelimli Programlama</span>
                                 <span class="chip lang-text" data-key="ders_3">Yazılım Tasarımı ve Modelleme</span>
                                 <span class="chip lang-text" data-key="ders_4">Sayısal Görüntü İşleme</span>
+                                <span class="chip lang-text" data-key="ders_5">Yazılım Gerçekleme ve Test</span>
                             </div>
                         </div>
                     </article>
@@ -235,7 +236,8 @@
                     <div class="chips">
                         <span class="chip">Git & GitHub</span><span class="chip">Flask</span><span class="chip">OpenCV</span>
                         <span class="chip">EasyOCR</span><span class="chip">Roboflow</span><span class="chip">Tkinter</span>
-                        <span class="chip">Qt Designer</span><span class="chip">REST API</span><span class="chip">VS Code</span>
+                        <span class="chip">Qt Designer</span><span class="chip">REST API</span><span class="chip">Cypress</span>
+                        <span class="chip">Ghidra</span><span class="chip">VS Code</span>
                     </div>
                 </div>
 
@@ -244,6 +246,8 @@
                     <h3 class="lang-text" data-key="yetenek_alan">Alanlar</h3>
                     <div class="chips">
                         <span class="chip lang-text" data-key="alan_siber">Siber Güvenlik</span>
+                        <span class="chip lang-text" data-key="alan_test">Yazılım Testi</span>
+                        <span class="chip lang-text" data-key="alan_tersine">Tersine Mühendislik</span>
                         <span class="chip lang-text" data-key="alan_ml">Makine Öğrenmesi</span>
                         <span class="chip lang-text" data-key="alan_goruntu">Görüntü İşleme</span>
                         <span class="chip lang-text" data-key="alan_web">Web Geliştirme</span>
@@ -273,6 +277,44 @@
             </div>
 
             <div class="projects-grid">
+                <!-- anova-power-cli -->
+                <article class="card project-card">
+                    <div class="project-banner banner-indigo"><i class="fas fa-microchip"></i></div>
+                    <div class="project-body">
+                        <div class="project-head">
+                            <h3>anova-power-cli</h3>
+                            <span class="label mono">Python</span>
+                        </div>
+                        <p class="project-sub lang-text" data-key="p_anova_alt">G*Power ANOVA motorunun tersine mühendislik ve clean-room yeniden yazımı</p>
+                        <ul class="bullets">
+                            <li class="lang-text" data-key="p_anova_1">Kaynak kodu olmayan hesap motorunu REA ve Ghidra ile inceleyip her kuralı binary'deki fonksiyon adresiyle kanıt defterine bağladım.</li>
+                            <li class="lang-text" data-key="p_anova_2">56 gerçek kâhin vektörüyle diferansiyel test: 245/245 alan birebir, örneklem büyüklüğü 17/17 tam eşleşme.</li>
+                            <li class="lang-text" data-key="p_anova_3">Hesap motoru CLI ve MCP sunucusu olarak çalışıyor; 150 otomatik test.</li>
+                        </ul>
+                        <div class="chips small"><span class="chip">Ghidra</span><span class="chip lang-text" data-key="tag_tersine">Tersine mühendislik</span><span class="chip">MCP</span></div>
+                        <a href="https://github.com/gorkemedizozpekmezci-del/anova-power-cli" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> <span class="lang-text" data-key="btn_kod">Kaynak kod</span></a>
+                    </div>
+                </article>
+
+                <!-- SE Primer -->
+                <article class="card project-card">
+                    <div class="project-banner banner-teal"><i class="fas fa-book-open"></i></div>
+                    <div class="project-body">
+                        <div class="project-head">
+                            <h3>SE Primer</h3>
+                            <span class="label mono">Web</span>
+                        </div>
+                        <p class="project-sub lang-text" data-key="p_se_alt">Yazılım mühendisliğini oynatan etkileşimli kitap</p>
+                        <ul class="bullets">
+                            <li class="lang-text" data-key="p_se_1">Sağlık yazılımı krizi senaryosunda karar verdiren, cevabı söylemeden soru soran Sokratik AI tutor.</li>
+                            <li class="lang-text" data-key="p_se_2">Spec önce: Gherkin kabul örnekleri ve durum makinesi; Google Stitch ve Google AI Studio ile geliştirildi.</li>
+                            <li class="lang-text" data-key="p_se_3">Cypress ile 8 karar yolunun tamamı uçtan uca test edildi (17/17); tutor cevabı ele verme oranı %0.</li>
+                        </ul>
+                        <div class="chips small"><span class="chip">Cypress</span><span class="chip">Gherkin</span><span class="chip lang-text" data-key="tag_yz">Yapay Zekâ</span></div>
+                        <a href="https://github.com/gorkemedizozpekmezci-del/se-primer" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> <span class="lang-text" data-key="btn_kod">Kaynak kod</span></a>
+                    </div>
+                </article>
+
                 <!-- Yanında -->
                 <article class="card project-card">
                     <div class="project-banner banner-rose"><i class="fas fa-hand-holding-heart"></i></div>
@@ -352,16 +394,6 @@
 
             <h3 class="sub-title lang-text" data-key="diger_baslik">Diğer Projeler</h3>
             <div class="mini-grid">
-                <a class="card mini-card" href="https://github.com/gorkemedizozpekmezci-del/anova-power-cli" target="_blank" rel="noopener">
-                    <div class="mini-top"><i class="fas fa-microchip"></i><i class="fab fa-github mini-gh"></i></div>
-                    <h4>anova-power-cli</h4>
-                    <p class="lang-text" data-key="p_anova">G*Power ANOVA motorunun Ghidra ile tersine mühendislik yapılarak sıfırdan yazılmış CLI ve MCP sunucusu.</p>
-                </a>
-                <a class="card mini-card" href="https://github.com/gorkemedizozpekmezci-del/se-primer" target="_blank" rel="noopener">
-                    <div class="mini-top"><i class="fas fa-book-open"></i><i class="fab fa-github mini-gh"></i></div>
-                    <h4>SE Primer</h4>
-                    <p class="lang-text" data-key="p_seprimer">Sokratik yapay zekâ eğitmenli interaktif yazılım mühendisliği kitabı; Cypress ile test edildi.</p>
-                </a>
                 <div class="card mini-card">
                     <div class="mini-top"><i class="fas fa-tree"></i></div>
                     <h4 class="lang-text" data-key="p_kacak_baslik">Kaçak Yapı Tespiti</h4>
@@ -453,16 +485,16 @@
             <div class="modal-head">
                 <h2 id="cv-modal-title" class="lang-text" data-key="modal_cv_baslik">Özgeçmişim</h2>
                 <div class="modal-actions">
-                    <a href="cv.pdf?v=2" class="btn btn-primary btn-sm" download="Gorkem_Ediz_Ozpekmezci_CV.pdf">
+                    <a href="cv.pdf?v=3" class="btn btn-primary btn-sm" download="Gorkem_Ediz_Ozpekmezci_CV.pdf">
                         <i class="fas fa-download"></i> <span class="lang-text" data-key="modal_indir_buton">İndir</span>
                     </a>
                     <button class="icon-btn close-cv-btn" aria-label="Kapat"><i class="fas fa-xmark"></i></button>
                 </div>
             </div>
-            <iframe src="cv.pdf?v=2" title="Özgeçmiş"></iframe>
+            <iframe src="cv.pdf?v=3" title="Özgeçmiş"></iframe>
         </div>
     </div>
 
-    <script src="script.js?v=3"></script>
+    <script src="script.js?v=4"></script>
 </body>
 </html>

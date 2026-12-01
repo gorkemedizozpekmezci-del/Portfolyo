@@ -38,16 +38,19 @@ const sozluk = {
     alan_goruntu: { tr: "Görüntü İşleme", en: "Image Processing" },
     alan_web: { tr: "Web Geliştirme", en: "Web Development" },
     alan_veri: { tr: "Veri Yapıları", en: "Data Structures" },
+    alan_test: { tr: "Yazılım Testi", en: "Software Testing" },
+    alan_tersine: { tr: "Tersine Mühendislik", en: "Reverse Engineering" },
 
     // Eğitim
     egitim_baslik: { tr: "Eğitim & Aktiviteler", en: "Education & Activities" },
     uni_isim: { tr: "Samsun Üniversitesi", en: "Samsun University" },
-    uni_tarih: { tr: "2022 – Devam ediyor", en: "2022 – Present" },
+    uni_tarih: { tr: "2024 – Devam ediyor", en: "2024 – Present" },
     uni_bolum: { tr: "Yazılım Mühendisliği · Lisans, 3. sınıf", en: "Software Engineering · B.Sc., 3rd year" },
     ders_1: { tr: "Algoritmalar ve Veri Yapıları", en: "Algorithms & Data Structures" },
     ders_2: { tr: "Nesne Yönelimli Programlama", en: "Object-Oriented Programming" },
     ders_3: { tr: "Yazılım Tasarımı ve Modelleme", en: "Software Design & Modeling" },
     ders_4: { tr: "Sayısal Görüntü İşleme", en: "Digital Image Processing" },
+    ders_5: { tr: "Yazılım Gerçekleme ve Test", en: "Software Implementation & Testing" },
     lise_isim: { tr: "Bahçelievler Anadolu Lisesi", en: "Bahçelievler Anatolian High School" },
     kulup_baslik: { tr: "Kulüpler", en: "Clubs" },
     kulup_siber: { tr: "SAMÜ Siber Güvenlik Kulübü", en: "SAMÜ Cyber Security Club" },
@@ -74,6 +77,32 @@ const sozluk = {
     btn_kod: { tr: "Kaynak kod", en: "Source code" },
     tag_yz: { tr: "Yapay Zekâ", en: "AI" },
     tag_guvenlik: { tr: "Güvenlik", en: "Security" },
+    tag_tersine: { tr: "Tersine mühendislik", en: "Reverse engineering" },
+
+    p_anova_alt: { tr: "G*Power ANOVA motorunun tersine mühendislik ve clean-room yeniden yazımı", en: "Reverse engineering and clean-room rewrite of the G*Power ANOVA engine" },
+    p_anova_1: {
+        tr: "Kaynak kodu olmayan hesap motorunu REA ve Ghidra ile inceleyip her kuralı binary'deki fonksiyon adresiyle kanıt defterine bağladım.",
+        en: "Analyzed the closed-source engine with REA and Ghidra, linking every rule to its function address in the binary in an evidence log."
+    },
+    p_anova_2: {
+        tr: "56 gerçek kâhin vektörüyle diferansiyel test: 245/245 alan birebir, örneklem büyüklüğü 17/17 tam eşleşme.",
+        en: "Differential testing against 56 real oracle vectors: 245/245 fields match exactly, sample size 17/17."
+    },
+    p_anova_3: { tr: "Hesap motoru CLI ve MCP sunucusu olarak çalışıyor; 150 otomatik test.", en: "The engine runs as a CLI and an MCP server; 150 automated tests." },
+
+    p_se_alt: { tr: "Yazılım mühendisliğini oynatan etkileşimli kitap", en: "An interactive book that lets you play through software engineering" },
+    p_se_1: {
+        tr: "Sağlık yazılımı krizi senaryosunda karar verdiren, cevabı söylemeden soru soran Sokratik AI tutor.",
+        en: "A healthcare software crisis scenario with a Socratic AI tutor that asks questions instead of giving answers."
+    },
+    p_se_2: {
+        tr: "Spec önce: Gherkin kabul örnekleri ve durum makinesi; Google Stitch ve Google AI Studio ile geliştirildi.",
+        en: "Spec first: Gherkin acceptance examples and a state machine; built with Google Stitch and Google AI Studio."
+    },
+    p_se_3: {
+        tr: "Cypress ile 8 karar yolunun tamamı uçtan uca test edildi (17/17); tutor cevabı ele verme oranı %0.",
+        en: "All 8 decision paths tested end to end with Cypress (17/17); the tutor gave away the answer 0% of the time."
+    },
 
     p_yaninda_baslik: { tr: "Yanında", en: "Yanında" },
     p_yaninda_alt: { tr: "Yaşlılar için yapay zekâ destekli bakım ve güvenlik", en: "AI-powered care and safety for the elderly" },
@@ -126,14 +155,6 @@ const sozluk = {
     p_lumocity_3: { tr: "Saf HTML/CSS/JS, kurulum gerektirmez.", en: "Pure HTML/CSS/JS, no installation needed." },
 
     diger_baslik: { tr: "Diğer Projeler", en: "Other Projects" },
-    p_anova: {
-        tr: "G*Power ANOVA motorunun Ghidra ile tersine mühendislik yapılarak sıfırdan yazılmış CLI ve MCP sunucusu.",
-        en: "Clean-room CLI and MCP server reimplementing the G*Power ANOVA engine, reverse-engineered with Ghidra."
-    },
-    p_seprimer: {
-        tr: "Sokratik yapay zekâ eğitmenli interaktif yazılım mühendisliği kitabı; Cypress ile test edildi.",
-        en: "Interactive software engineering book with a Socratic AI tutor, tested with Cypress."
-    },
     p_kacak_baslik: { tr: "Kaçak Yapı Tespiti", en: "Illegal Construction Detection" },
     p_kacak: {
         tr: "Python, OpenCV ve Roboflow ile ormanlık alanlarda kaçak yapıları tespit eden görüntü işleme sistemi.",
