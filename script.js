@@ -177,6 +177,8 @@ const sozluk = {
 
     // İletişim
     iletisim_baslik: { tr: "İletişim", en: "Contact" },
+    iletisim_cta1: { tr: "Birlikte bir şeyler", en: "Let's build" },
+    iletisim_cta2: { tr: "üretelim", en: "something" },
     iletisim_metin: {
         tr: "Staj, ekip projesi ya da sadece tanışmak için yazabilirsiniz. En kısa sürede dönüş yaparım.",
         en: "Reach out about internships, team projects or just to say hi. I'll get back to you as soon as possible."
@@ -360,6 +362,7 @@ function initProBlackhole() {
             this.speed = (Math.random() * 0.002 + 0.001) + (0.5 / (this.baseRadius + 100));
             this.prevX = null; this.prevY = null;
             this.opacityModifier = Math.random() * 0.6 + 0.4;
+            this.vurgu = Math.random() < 0.18;   // yıldızların bir kısmı vurgu renginde
         }
         update() {
             this.angle += this.speed;
@@ -373,7 +376,9 @@ function initProBlackhole() {
             if (this.prevX === null) { this.prevX = this.x; this.prevY = this.y; return; }
             const opacity = Math.max(0.1, (1 - this.currentRadius / maxorbit) * this.opacityModifier);
             context.beginPath();
-            context.strokeStyle = isDark ? `rgba(186, 230, 253, ${opacity})` : `rgba(15, 23, 42, ${opacity})`;
+            context.strokeStyle = this.vurgu
+                ? `rgba(${isDark ? '212, 255, 58' : '101, 163, 13'}, ${opacity})`
+                : (isDark ? `rgba(228, 228, 231, ${opacity})` : `rgba(11, 11, 12, ${opacity})`);
             context.lineWidth = 0.9;
             context.moveTo(this.prevX, this.prevY);
             context.lineTo(this.x, this.y);
@@ -392,7 +397,7 @@ function initProBlackhole() {
     function loop() {
         if (gorunur) {
             const isDark = htmlEl.getAttribute('data-theme') === 'dark';
-            context.fillStyle = isDark ? 'rgba(7, 11, 20, 0.22)' : 'rgba(246, 248, 252, 0.22)';
+            context.fillStyle = isDark ? 'rgba(9, 9, 11, 0.22)' : 'rgba(244, 244, 239, 0.22)';
             context.fillRect(0, 0, cw, ch);
             for (let i = 0; i < stars.length; i++) { stars[i].update(); stars[i].draw(isDark); }
         }
@@ -434,6 +439,19 @@ const revealObserver = new IntersectionObserver((entries, observer) => {
 document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
 /* =========================================
-   8. FOOTER YILI
+   8. KARTLARDA FAREYİ TAKİP EDEN IŞIK
+========================================= */
+if (!hareketAzalt && window.matchMedia('(hover: hover)').matches) {
+    document.querySelectorAll('.card').forEach(kart => {
+        kart.addEventListener('pointermove', e => {
+            const r = kart.getBoundingClientRect();
+            kart.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+            kart.style.setProperty('--my', (e.clientY - r.top) + 'px');
+        });
+    });
+}
+
+/* =========================================
+   9. FOOTER YILI
 ========================================= */
 document.getElementById('year').textContent = new Date().getFullYear();
