@@ -32,7 +32,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css?v=5">
+    <link rel="stylesheet" href="style.css?v=6">
 
     <!-- Kayıtlı tema tercihini sayfa çizilmeden önce uygula (yanıp sönmeyi önler) -->
     <script>
@@ -239,7 +239,7 @@
                     <div class="skill-icon"><i class="fas fa-toolbox"></i></div>
                     <h3 class="lang-text" data-key="yetenek_arac">Kütüphane & Araçlar</h3>
                     <div class="chips">
-                        <span class="chip">Git & GitHub</span><span class="chip">Flask</span><span class="chip">OpenCV</span>
+                        <span class="chip">Git & GitHub</span><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">MySQL</span><span class="chip">Flask</span><span class="chip">OpenCV</span>
                         <span class="chip">EasyOCR</span><span class="chip">Roboflow</span><span class="chip">Tkinter</span>
                         <span class="chip">Qt Designer</span><span class="chip">REST API</span><span class="chip">Cypress</span>
                         <span class="chip">Ghidra</span><span class="chip">VS Code</span>
@@ -320,41 +320,41 @@
                     </div>
                 </article>
 
-                <!-- Yanında -->
+                <!-- BiletHane -->
                 <article class="card project-card span-5">
-                    <div class="project-top"><span class="project-num">03</span><span class="project-icon"><i class="fas fa-hand-holding-heart"></i></span></div>
+                    <div class="project-top"><span class="project-num">03</span><span class="project-icon"><i class="fas fa-ticket"></i></span></div>
                     <div class="project-body">
                         <div class="project-head">
-                            <h3 class="lang-text" data-key="p_yaninda_baslik">Yanında</h3>
-                            <span class="label mono">YZM301</span>
+                            <h3>BiletHane</h3>
+                            <span class="label mono">Node.js</span>
                         </div>
-                        <p class="project-sub lang-text" data-key="p_yaninda_alt">Yaşlılar için yapay zekâ destekli bakım ve güvenlik</p>
+                        <p class="project-sub lang-text" data-key="p_bilet_alt">Etkinlik bilet satış sitesi (İnternet ve Web Programlama final projesi)</p>
                         <ul class="bullets">
-                            <li class="lang-text" data-key="p_yaninda_1">Telefon dolandırıcılığına karşı Türkçe kalıplarla açıklanabilir risk puanı üreten dolandırıcılık kalkanı.</li>
-                            <li class="lang-text" data-key="p_yaninda_2">Canlı deprem verisiyle 200 km içindeki depremde ebeveyne "İyi misiniz?" soran deprem modu.</li>
-                            <li class="lang-text" data-key="p_yaninda_3">Türkçe sesli asistan ve aile paneli.</li>
+                            <li class="lang-text" data-key="p_bilet_1">Misafir, üye, VIP ve yönetici rolleriyle yetkilendirme; VIP ön satış, kontenjan ve kupon kuralları.</li>
+                            <li class="lang-text" data-key="p_bilet_2">Kontenjan aşımını önleyen transaction'lı satın alma, QR kodlu PDF e-bilet, bekleme listesi ve salon planından koltuk seçimi.</li>
+                            <li class="lang-text" data-key="p_bilet_3">CSRF koruması, bcrypt, kişiye özel öneri sistemi, sadakat puanı ve yönetim paneli.</li>
                         </ul>
-                        <div class="chips small"><span class="chip">JavaScript</span><span class="chip lang-text" data-key="tag_yz">Yapay Zekâ</span><span class="chip lang-text" data-key="tag_guvenlik">Güvenlik</span></div>
-                        <a href="https://github.com/gorkemedizozpekmezci-del/yaninda" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> <span class="lang-text" data-key="btn_kod">Kaynak kod</span></a>
+                        <div class="chips small"><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">MySQL</span><span class="chip">EJS</span></div>
+                        <a href="https://github.com/gorkemedizozpekmezci-del/bilethane" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> <span class="lang-text" data-key="btn_kod">Kaynak kod</span></a>
                     </div>
                 </article>
 
-                <!-- Ekran Çeviri Asistanı -->
+                <!-- Reflog Nöbetçi -->
                 <article class="card project-card span-7">
-                    <div class="project-top"><span class="project-num">04</span><span class="project-icon"><i class="fas fa-language"></i></span></div>
+                    <div class="project-top"><span class="project-num">04</span><span class="project-icon"><i class="fas fa-code-branch"></i></span></div>
                     <div class="project-body">
                         <div class="project-head">
-                            <h3 class="lang-text" data-key="p_ceviri_baslik">Ekran Çeviri Asistanı</h3>
+                            <h3>Reflog Nöbetçi</h3>
                             <span class="label mono">Python</span>
                         </div>
-                        <p class="project-sub lang-text" data-key="p_ceviri_alt">Ekrandaki metni OCR ile okuyup anlık çeviren masaüstü aracı</p>
+                        <p class="project-sub lang-text" data-key="p_reflog_alt">Git kazalarına tek klipte çözüm gösteren soru yönlendiricisi</p>
                         <ul class="bullets">
-                            <li class="lang-text" data-key="p_ceviri_1">Oyunlar ve yabancı dildeki uygulamalar için seçilen ekran bölgesini okur, çevirir ve sesli okur.</li>
-                            <li class="lang-text" data-key="p_ceviri_2">3 katmanlı çeviri motoru: internetsiz çalışan NLLB-200, Gemini AI ve hızlı yedek motor.</li>
-                            <li class="lang-text" data-key="p_ceviri_3">F8–F11 global kısayolları.</li>
+                            <li class="lang-text" data-key="p_reflog_1">"git reset --hard attım" diyen öğrenciye doğru kurtarma klibini seçen katmanlı yönlendirici: guard → kurallar → çevrimdışı TF-IDF → isteğe bağlı LLM.</li>
+                            <li class="lang-text" data-key="p_reflog_2">35 soruluk altın eval seti: Top-1 doğruluk %91,4, prompt-injection yakalama %100, p95 gecikme ~1 ms.</li>
+                            <li class="lang-text" data-key="p_reflog_3">32 birim testi ve deterministik CI kapısı; klipler Türkçe TTS ve ffmpeg ile üretildi.</li>
                         </ul>
-                        <div class="chips small"><span class="chip">EasyOCR</span><span class="chip">OpenCV</span><span class="chip">Tkinter</span><span class="chip">NLLB-200</span></div>
-                        <a href="https://github.com/gorkemedizozpekmezci-del/ceviri_asistani" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> <span class="lang-text" data-key="btn_kod">Kaynak kod</span></a>
+                        <div class="chips small"><span class="chip">Python</span><span class="chip">TF-IDF</span><span class="chip lang-text" data-key="tag_eval">Eval & Test</span></div>
+                        <a href="https://github.com/seyyah/repli-qa/pull/24" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> <span class="lang-text" data-key="btn_kod">Kaynak kod</span></a>
                     </div>
                 </article>
 
@@ -377,9 +377,47 @@
                     </div>
                 </article>
 
-                <!-- Lumocity -->
+                <!-- Yanında -->
                 <article class="card project-card span-5">
-                    <div class="project-top"><span class="project-num">06</span><span class="project-icon"><i class="fas fa-brain"></i></span></div>
+                    <div class="project-top"><span class="project-num">06</span><span class="project-icon"><i class="fas fa-hand-holding-heart"></i></span></div>
+                    <div class="project-body">
+                        <div class="project-head">
+                            <h3 class="lang-text" data-key="p_yaninda_baslik">Yanında</h3>
+                            <span class="label mono">YZM301</span>
+                        </div>
+                        <p class="project-sub lang-text" data-key="p_yaninda_alt">Yaşlılar için yapay zekâ destekli bakım ve güvenlik</p>
+                        <ul class="bullets">
+                            <li class="lang-text" data-key="p_yaninda_1">Telefon dolandırıcılığına karşı Türkçe kalıplarla açıklanabilir risk puanı üreten dolandırıcılık kalkanı.</li>
+                            <li class="lang-text" data-key="p_yaninda_2">Canlı deprem verisiyle 200 km içindeki depremde ebeveyne "İyi misiniz?" soran deprem modu.</li>
+                            <li class="lang-text" data-key="p_yaninda_3">Türkçe sesli asistan ve aile paneli.</li>
+                        </ul>
+                        <div class="chips small"><span class="chip">JavaScript</span><span class="chip lang-text" data-key="tag_yz">Yapay Zekâ</span><span class="chip lang-text" data-key="tag_guvenlik">Güvenlik</span></div>
+                        <a href="https://github.com/gorkemedizozpekmezci-del/yaninda" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> <span class="lang-text" data-key="btn_kod">Kaynak kod</span></a>
+                    </div>
+                </article>
+
+                <!-- Ekran Çeviri Asistanı -->
+                <article class="card project-card span-5">
+                    <div class="project-top"><span class="project-num">07</span><span class="project-icon"><i class="fas fa-language"></i></span></div>
+                    <div class="project-body">
+                        <div class="project-head">
+                            <h3 class="lang-text" data-key="p_ceviri_baslik">Ekran Çeviri Asistanı</h3>
+                            <span class="label mono">Python</span>
+                        </div>
+                        <p class="project-sub lang-text" data-key="p_ceviri_alt">Ekrandaki metni OCR ile okuyup anlık çeviren masaüstü aracı</p>
+                        <ul class="bullets">
+                            <li class="lang-text" data-key="p_ceviri_1">Oyunlar ve yabancı dildeki uygulamalar için seçilen ekran bölgesini okur, çevirir ve sesli okur.</li>
+                            <li class="lang-text" data-key="p_ceviri_2">3 katmanlı çeviri motoru: internetsiz çalışan NLLB-200, Gemini AI ve hızlı yedek motor.</li>
+                            <li class="lang-text" data-key="p_ceviri_3">F8–F11 global kısayolları.</li>
+                        </ul>
+                        <div class="chips small"><span class="chip">EasyOCR</span><span class="chip">OpenCV</span><span class="chip">Tkinter</span><span class="chip">NLLB-200</span></div>
+                        <a href="https://github.com/gorkemedizozpekmezci-del/ceviri_asistani" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> <span class="lang-text" data-key="btn_kod">Kaynak kod</span></a>
+                    </div>
+                </article>
+
+                <!-- Lumocity -->
+                <article class="card project-card span-7">
+                    <div class="project-top"><span class="project-num">08</span><span class="project-icon"><i class="fas fa-brain"></i></span></div>
                     <div class="project-body">
                         <div class="project-head">
                             <h3 class="lang-text" data-key="p_lumocity_baslik">Lumocity</h3>
@@ -492,16 +530,16 @@
             <div class="modal-head">
                 <h2 id="cv-modal-title" class="lang-text" data-key="modal_cv_baslik">Özgeçmişim</h2>
                 <div class="modal-actions">
-                    <a href="cv.pdf?v=3" class="btn btn-primary btn-sm" download="Gorkem_Ediz_Ozpekmezci_CV.pdf">
+                    <a href="cv.pdf?v=4" class="btn btn-primary btn-sm" download="Gorkem_Ediz_Ozpekmezci_CV.pdf">
                         <i class="fas fa-download"></i> <span class="lang-text" data-key="modal_indir_buton">İndir</span>
                     </a>
                     <button class="icon-btn close-cv-btn" aria-label="Kapat"><i class="fas fa-xmark"></i></button>
                 </div>
             </div>
-            <iframe src="cv.pdf?v=3" title="Özgeçmiş"></iframe>
+            <iframe src="cv.pdf?v=4" title="Özgeçmiş"></iframe>
         </div>
     </div>
 
-    <script src="script.js?v=5"></script>
+    <script src="script.js?v=6"></script>
 </body>
 </html>
