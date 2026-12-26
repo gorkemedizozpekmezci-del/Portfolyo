@@ -52,7 +52,9 @@ const sozluk = {
     ders_4: { tr: "Sayısal Görüntü İşleme", en: "Digital Image Processing" },
     ders_5: { tr: "Yazılım Gerçekleme ve Test", en: "Software Implementation & Testing" },
     lise_isim: { tr: "Bahçelievler Anadolu Lisesi", en: "Bahçelievler Anatolian High School" },
-    kulup_baslik: { tr: "Kulüpler", en: "Clubs" },
+    kulup_baslik: { tr: "Takım & Kulüpler", en: "Team & Clubs" },
+    kulup_ikarus: { tr: "İkarus AR-GE Takımı (TEKNOFEST)", en: "İkarus R&D Team (TEKNOFEST)" },
+    kulup_uye: { tr: "Üye", en: "Member" },
     kulup_siber: { tr: "SAMÜ Siber Güvenlik Kulübü", en: "SAMÜ Cyber Security Club" },
     kulup_siber_tarih: { tr: "2026 – Devam ediyor", en: "2026 – Present" },
     kulup_muzik: { tr: "SAMÜ Müzik Kulübü", en: "SAMÜ Music Club" },
@@ -75,113 +77,48 @@ const sozluk = {
     // Projeler
     projeler_baslik: { tr: "Öne Çıkan Projeler", en: "Featured Projects" },
     btn_kod: { tr: "Kaynak kod", en: "Source code" },
-    tag_yz: { tr: "Yapay Zekâ", en: "AI" },
-    tag_guvenlik: { tr: "Güvenlik", en: "Security" },
-    tag_tersine: { tr: "Tersine mühendislik", en: "Reverse engineering" },
 
-    p_anova_alt: { tr: "G*Power ANOVA motorunun tersine mühendislik ve clean-room yeniden yazımı", en: "Reverse engineering and clean-room rewrite of the G*Power ANOVA engine" },
-    p_anova_1: {
-        tr: "Kaynak kodu olmayan hesap motorunu REA ve Ghidra ile inceleyip her kuralı binary'deki fonksiyon adresiyle kanıt defterine bağladım.",
-        en: "Analyzed the closed-source engine with REA and Ghidra, linking every rule to its function address in the binary in an evidence log."
-    },
-    p_anova_2: {
-        tr: "56 gerçek kâhin vektörüyle diferansiyel test: 245/245 alan birebir, örneklem büyüklüğü 17/17 tam eşleşme.",
-        en: "Differential testing against 56 real oracle vectors: 245/245 fields match exactly, sample size 17/17."
-    },
-    p_anova_3: { tr: "Hesap motoru CLI ve MCP sunucusu olarak çalışıyor; 150 otomatik test.", en: "The engine runs as a CLI and an MCP server; 150 automated tests." },
-
-    p_se_alt: { tr: "Yazılım mühendisliğini oynatan etkileşimli kitap", en: "An interactive book that lets you play through software engineering" },
-    p_se_1: {
-        tr: "Sağlık yazılımı krizi senaryosunda karar verdiren, cevabı söylemeden soru soran Sokratik AI tutor.",
-        en: "A healthcare software crisis scenario with a Socratic AI tutor that asks questions instead of giving answers."
-    },
-    p_se_2: {
-        tr: "Spec önce: Gherkin kabul örnekleri ve durum makinesi; Google Stitch ve Google AI Studio ile geliştirildi.",
-        en: "Spec first: Gherkin acceptance examples and a state machine; built with Google Stitch and Google AI Studio."
-    },
-    p_se_3: {
-        tr: "Cypress ile 8 karar yolunun tamamı uçtan uca test edildi (17/17); tutor cevabı ele verme oranı %0.",
-        en: "All 8 decision paths tested end to end with Cypress (17/17); the tutor gave away the answer 0% of the time."
-    },
-
+    p_iha_baslik: { tr: "Küçük İHA Tespiti", en: "Small Drone Detection" },
+    p_iha_alt: { tr: "Gökyüzündeki küçük drone'ları bulan görüntü işleme sistemi", en: "Image processing system that finds small drones in the sky" },
+    p_iha_1: { tr: "Klasik görüntü işleme aday bölgeleri buluyor, hafif bir sinir ağı bunları drone, kuş veya arka plan olarak ayırıyor.", en: "Classical image processing finds candidate regions; a lightweight neural network labels them as drone, bird or background." },
+    p_iha_2: { tr: "Ekran kartı gerekmiyor: işlemcide 640×480 çözünürlükte saniyede 48 kare işliyor.", en: "No graphics card needed: it processes 48 frames per second at 640×480 on a CPU." },
+    p_iha_3: { tr: "Model 0,59 MB, drone sınıfında F1 değeri 0,905. Aynı veriyle eğittiğim YOLO11n'den yaklaşık 9 kat küçük; tespit doğruluğunda YOLO11n önde.", en: "The model is 0.59 MB with an F1 of 0.905 for drones. It is about 9 times smaller than the YOLO11n I trained on the same data; YOLO11n leads in detection accuracy." },
+    p_niyet_baslik: { tr: "Niyet Tuvali", en: "Niyet Tuvali" },
+    p_niyet_alt: { tr: "İsteğe göre şekillenen sayfa", en: "A page shaped by what you ask for" },
+    p_niyet_1: { tr: "İsteğini yazıyorsun, dil modeli 7 hazır bileşenden uygun olanı seçip dolduruyor: geri sayım, grafik, hava durumu, yapılacaklar...", en: "You type a request; the language model picks and fills one of 7 ready-made components: countdown, chart, weather, to-do list..." },
+    p_niyet_2: { tr: "Model HTML veya kod üretmiyor, şemaya uymayan çıktı reddediliyor; her değişiklik onayınla kaydediliyor.", en: "The model never writes HTML or code, output that breaks the schema is rejected, and every change is saved only with your approval." },
+    p_niyet_3: { tr: "10 isteklik test setinde 10/10 doğru sonuç.", en: "10 out of 10 correct on a 10-request test set." },
+    p_kalem_alt: { tr: "Serbest çalışanlar için teklif, maliyet ve teslimat planlayıcı", en: "Quote, cost and delivery planner for freelancers" },
+    p_kalem_1: { tr: "PDF teklif hazırlıyor; hesap ve sunucu gerektirmiyor, veriler tarayıcıda kalıyor.", en: "Creates PDF quotes with no account or server; the data stays in the browser." },
+    p_kalem_2: { tr: "Maliyet ve kâr bilgisi müşteriye giden belgeye hiç aktarılmıyor.", en: "Costs and margins never reach the document sent to the client." },
+    p_kalem_3: { tr: "Testler her değişiklikte Chrome, Edge, Firefox ve WebKit üzerinde otomatik çalışıyor.", en: "Tests run automatically on Chrome, Edge, Firefox and WebKit with every change." },
+    p_anova_alt: { tr: "G*Power'ın tek yönlü ANOVA hesabının sıfırdan yazılmış hâli", en: "G*Power's one-way ANOVA calculation, rewritten from scratch" },
+    p_anova_1: { tr: "Kaynak kodu olmayan hesap motorunu Ghidra ile inceledim, her kuralı programdaki yerini göstererek belgeledim.", en: "I analyzed the closed-source engine with Ghidra and documented every rule with its location in the program." },
+    p_anova_2: { tr: "Orijinal programla karşılaştırdığım 245 çıktı alanının tümü eşleşti.", en: "All 245 output fields I compared with the original program matched." },
+    p_anova_3: { tr: "Komut satırından ve MCP sunucusu olarak çalışıyor; yapay zekâ araçları aynı motoru doğrudan kullanabiliyor.", en: "Runs from the command line and as an MCP server, so AI tools can use the same engine directly." },
+    p_bilet_alt: { tr: "Etkinlik bilet satış sitesi", en: "Event ticketing website" },
+    p_bilet_1: { tr: "Misafir, üye, VIP, editör ve yönetici rolleri; VIP ön satış ve kupon kuralları.", en: "Guest, member, VIP, editor and admin roles; VIP presale and coupon rules." },
+    p_bilet_2: { tr: "Satın alma tek bir veritabanı işlemi içinde yapılıyor, kontenjan aşılmıyor.", en: "Checkout runs in a single database transaction, so events never oversell." },
+    p_bilet_3: { tr: "Salon planından koltuk seçimi, QR kodlu PDF bilet, bekleme listesi ve yönetim paneli.", en: "Seat selection from a venue map, PDF tickets with QR codes, a waitlist and an admin panel." },
+    p_kavira_alt: { tr: "Mobilya atölyeleri için maliyet ve kesim planı. Bir arkadaşımla yürüttüğümüz yan proje.", en: "Costing and cutting plans for furniture workshops. A side project I run with a friend." },
+    p_kavira_1: { tr: "Ölçüsü girilen 41 modeli parçalarına ayırıyor, maliyeti kalem kalem çıkarıyor.", en: "Breaks 41 models into parts from the entered dimensions and itemizes the cost." },
+    p_kavira_2: { tr: "Parçaları gerçek plaka ölçüsüne yerleştiriyor; kesim planı, fire ve aksesuar listesi otomatik çıkıyor.", en: "Places the parts on real sheet sizes; cutting plan, waste and hardware list are generated automatically." },
+    p_kavira_3: { tr: "3D önizleme ve müşteriye gönderilebilen teklif çıktısı var.", en: "Includes a 3D preview and customer-ready quotes." },
+    p_reflog: { tr: "Git kazası yaşayan öğrenciye doğru kurtarma videosunu bulan soru yönlendirici. 35 soruluk testte doğruluk %91,4.", en: "A question router that finds the right recovery clip for students after a Git accident. 91.4% accuracy on a 35-question test." },
+    p_se: { tr: "Yazılım mühendisliğini oynayarak öğreten kitap; yapay zekâ öğretmeni cevabı söylemiyor, soru soruyor.", en: "A book that teaches software engineering through play; its AI tutor asks questions instead of giving answers." },
+    p_yaninda: { tr: "Yaşlı ebeveynler ve aileleri için dolandırıcılık uyarısı, deprem modu ve Türkçe sesli asistan.", en: "Scam warnings, an earthquake mode and a Turkish voice assistant for elderly parents and their families." },
+    p_ceviri: { tr: "Ekrandan seçilen bölgeyi okuyup çeviren ve seslendiren masaüstü aracı; internetsiz de çalışıyor.", en: "Desktop tool that reads, translates and speaks a selected screen region; it also works offline." },
+    btn_demo: { tr: "Canlı demo", en: "Live demo" },
     p_yaninda_baslik: { tr: "Yanında", en: "Yanında" },
-    p_yaninda_alt: { tr: "Yaşlılar için yapay zekâ destekli bakım ve güvenlik", en: "AI-powered care and safety for the elderly" },
-    p_yaninda_1: {
-        tr: "Telefon dolandırıcılığına karşı Türkçe kalıplarla açıklanabilir risk puanı üreten dolandırıcılık kalkanı.",
-        en: "A fraud shield that produces an explainable risk score against phone scams using Turkish speech patterns."
-    },
-    p_yaninda_2: {
-        tr: "Canlı deprem verisiyle 200 km içindeki depremde ebeveyne \"İyi misiniz?\" soran deprem modu.",
-        en: "Earthquake mode that uses live data and asks the parent \"Are you okay?\" after any quake within 200 km."
-    },
-    p_yaninda_3: { tr: "Türkçe sesli asistan ve aile paneli.", en: "Turkish voice assistant and family dashboard." },
-
     p_ceviri_baslik: { tr: "Ekran Çeviri Asistanı", en: "Screen Translation Assistant" },
-    p_ceviri_alt: { tr: "Ekrandaki metni OCR ile okuyup anlık çeviren masaüstü aracı", en: "Desktop tool that reads on-screen text via OCR and translates it instantly" },
-    p_ceviri_1: {
-        tr: "Oyunlar ve yabancı dildeki uygulamalar için seçilen ekran bölgesini okur, çevirir ve sesli okur.",
-        en: "Reads, translates and speaks a selected screen region, for games and foreign-language apps."
-    },
-    p_ceviri_2: {
-        tr: "3 katmanlı çeviri motoru: internetsiz çalışan NLLB-200, Gemini AI ve hızlı yedek motor.",
-        en: "3-tier translation engine: offline NLLB-200, Gemini AI and a fast fallback engine."
-    },
-    p_ceviri_3: { tr: "F8–F11 global kısayolları.", en: "F8–F11 global hotkeys." },
-
-    p_bilet_alt: { tr: "Etkinlik bilet satış sitesi (İnternet ve Web Programlama final projesi)", en: "Event ticketing website (Internet and Web Programming final project)" },
-    p_bilet_1: { tr: "Misafir, üye, VIP ve yönetici rolleriyle yetkilendirme; VIP ön satış, kontenjan ve kupon kuralları.", en: "Role-based access for guests, members, VIPs and admins; VIP presale, capacity and coupon rules." },
-    p_bilet_2: { tr: "Kontenjan aşımını önleyen transaction'lı satın alma, QR kodlu PDF e-bilet, bekleme listesi ve salon planından koltuk seçimi.", en: "Transactional checkout that prevents overselling, QR-coded PDF e-tickets, a waitlist and seat selection from a venue map." },
-    p_bilet_3: { tr: "CSRF koruması, bcrypt, kişiye özel öneri sistemi, sadakat puanı ve yönetim paneli.", en: "CSRF protection, bcrypt, personalised recommendations, loyalty points and an admin panel." },
-    p_reflog_alt: { tr: "Git kazalarına tek klipte çözüm gösteren soru yönlendiricisi", en: "A question router that answers Git accidents with a single recovery clip" },
-    p_reflog_1: { tr: "\"git reset --hard attım\" diyen öğrenciye doğru kurtarma klibini seçen katmanlı yönlendirici: guard → kurallar → çevrimdışı TF-IDF → isteğe bağlı LLM.", en: "A layered router that picks the right recovery clip for a student who just ran \"git reset --hard\": guard → rules → offline TF-IDF → optional LLM." },
-    p_reflog_2: { tr: "35 soruluk altın eval seti: Top-1 doğruluk %91,4, prompt-injection yakalama %100, p95 gecikme ~1 ms.", en: "35-question golden eval set: 91.4% top-1 accuracy, 100% prompt-injection detection, ~1 ms p95 latency." },
-    p_reflog_3: { tr: "32 birim testi ve deterministik CI kapısı; klipler Türkçe TTS ve ffmpeg ile üretildi.", en: "32 unit tests and a deterministic CI gate; clips generated with Turkish TTS and ffmpeg." },
-    tag_eval: { tr: "Eval & Test", en: "Eval & Testing" },
     p_kavira_baslik: { tr: "Kavira Mobilya", en: "Kavira Mobilya" },
     p_kavira_etiket: { tr: "Canlı ürün", en: "Live product" },
-    p_kavira_alt: { tr: "Mobilya atölyeleri için maliyet hesaplama ve kesim planı yazılımı", en: "Costing and cutting-plan software for furniture workshops" },
-    p_kavira_1: {
-        tr: "Ölçüleri girilen 41 farklı model (dolap, yatak, koltuk, masa...) parçalara ayrılır; maliyet kalem kalem hesaplanır.",
-        en: "41 models (wardrobes, beds, sofas, tables...) are broken into parts from the entered dimensions, with an itemized cost breakdown."
-    },
-    p_kavira_2: {
-        tr: "Parçalar gerçek plaka ölçüsüne yerleştirilir; kesim planı, fire hesabı ve aksesuar listesi otomatik çıkar, daha az plakayla üretim için öneriler sunulur.",
-        en: "Parts are nested onto real sheet sizes; cutting plans, waste and hardware lists are generated automatically, with suggestions to use fewer sheets."
-    },
-    p_kavira_3: {
-        tr: "3D önizleme, iç bölme editörü ve müşteriye gönderilebilen teklif çıktısı.",
-        en: "3D preview, interior layout editor and customer-ready quotes."
-    },
     tag_maliyet: { tr: "Maliyet hesabı", en: "Cost calculation" },
     tag_kesim: { tr: "Kesim optimizasyonu", en: "Cut optimization" },
     tag_3d: { tr: "3D önizleme", en: "3D preview" },
     btn_site: { tr: "Siteyi ziyaret et", en: "Visit website" },
 
-    p_lumocity_baslik: { tr: "Lumocity", en: "Lumocity" },
-    p_lumocity_alt: { tr: "Beyin antrenmanı sitesi", en: "Brain training website" },
-    p_lumocity_1: { tr: "Lumosity'den esinlenen 29 beyin oyunu.", en: "29 brain games inspired by Lumosity." },
-    p_lumocity_2: { tr: "Beyin haritası ve üyelik/profil sistemi.", en: "Brain map and membership/profile system." },
-    p_lumocity_3: { tr: "Saf HTML/CSS/JS, kurulum gerektirmez.", en: "Pure HTML/CSS/JS, no installation needed." },
-
     diger_baslik: { tr: "Diğer Projeler", en: "Other Projects" },
-    p_kacak_baslik: { tr: "Kaçak Yapı Tespiti", en: "Illegal Construction Detection" },
-    p_kacak: {
-        tr: "Python, OpenCV ve Roboflow ile ormanlık alanlarda kaçak yapıları tespit eden görüntü işleme sistemi.",
-        en: "Image processing system that detects illegal structures in forest areas using Python, OpenCV and Roboflow."
-    },
-    p_oyun_baslik: { tr: "Oyun Pazarı", en: "Game Market" },
-    p_oyun: {
-        tr: "Python ve SQL ile oyunlar için sanal para satın alma sistemi (Programlama-2).",
-        en: "In-game currency purchase system built with Python and SQL (Programming II)."
-    },
-    p_school: {
-        tr: "API ile öğrenci kaydı tutan ve sınav başarı sıralaması çıkaran öğrenci bilgi sistemi (OOP).",
-        en: "Student information system that stores records via an API and ranks exam results (OOP)."
-    },
-    p_pis: {
-        tr: "Projeleri kaydeden, bütçe atayan ve silen API tabanlı proje bilgi sistemi (Yazılım Tasarımı).",
-        en: "API-based project information system to create, budget and delete projects (Software Design)."
-    },
     btn_tum_projeler: { tr: "Tüm projeler GitHub'da", en: "All projects on GitHub" },
 
     // İletişim
