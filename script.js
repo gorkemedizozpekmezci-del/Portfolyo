@@ -13,8 +13,8 @@ const sozluk = {
     hero_durum: { tr: "Staj ve proje fırsatlarına açığım", en: "Open to internships and projects" },
     hero_rol: { tr: "Yazılım Mühendisliği Öğrencisi", en: "Software Engineering Student" },
     hero_ozet: {
-        tr: "Siber güvenlik ve yapay zekâ odağında; fikirden çalışan ürüne kadar uçtan uca yazılım geliştiriyorum.",
-        en: "Focused on cyber security and AI, I build software end to end, from idea to working product."
+        tr: "Yapay zekâ odaklı projeler ve akıllı sistemler geliştirmeye odaklanıyorum. Modern yapay zekâ araçlarını kullanarak süreçleri hızlandıran, verimli ve ölçeklenebilir çözümler tasarlıyorum. Sürekli gelişen bu alanda yeni teknolojileri yakından takip ediyor, fikirleri çalışan sistemlere dönüştürmekten keyif alıyorum. Amacım, yapay zekânın sunduğu imkânlarla gerçek problemlere değer katan yenilikçi ürünler ortaya koymak.",
+        en: "I focus on building AI-driven projects and intelligent systems. Using modern AI tools, I design efficient, scalable solutions that speed up processes. I follow new technologies closely in this fast-moving field and enjoy turning ideas into working systems. My goal is to use what AI offers to create innovative products that add value to real problems."
     },
     hero_proje_buton: { tr: "Projelerimi Gör", en: "View Projects" },
     hero_cv_buton: { tr: "Özgeçmiş", en: "Resume" },
@@ -23,8 +23,8 @@ const sozluk = {
     // Hakkımda
     hakkimda_baslik: { tr: "Hakkımda", en: "About Me" },
     hakkimda_metin1: {
-        tr: "Samsun Üniversitesi Yazılım Mühendisliği 3. sınıf öğrencisiyim. Siber güvenliğe ilgi duyuyor; güvenlik açıkları, sistem güvenliği ve makine öğrenmesiyle tehdit tespiti üzerine çalışıyorum.",
-        en: "I'm a 3rd-year Software Engineering student at Samsun University. I'm interested in cyber security and work on vulnerabilities, system security and machine-learning-based threat detection."
+        tr: "Samsun Üniversitesi Yazılım Mühendisliği 3. sınıf öğrencisiyim. Yapay zekâ ile birlikte projeler ve sistemler geliştiriyorum: görüntü işleme, dil modeli kullanan uygulamalar ve yapay zekâ araçlarının kullanabildiği yazılımlar. Siber güvenlikle de ilgileniyorum.",
+        en: "I'm a 3rd-year Software Engineering student at Samsun University. I build projects and systems together with AI: image processing, apps that use language models, and software that AI tools can use. I'm also interested in cyber security."
     },
     hakkimda_metin2: {
         tr: "Python, C/C# ve JavaScript ile makine öğrenmesi, görüntü işleme, masaüstü araçları ve canlıya alınmış web uygulamaları geliştirdim. Projelerimi GitHub'da açık kaynak olarak yayımlıyor, fikirden çalışan ürüne kadar uçtan uca geliştirmeyi seviyorum. Staj ve ekip projelerinde sorumluluk almaya hazırım.",
@@ -206,8 +206,8 @@ const sozluk = {
 
 // Hero'da dönen ilgi alanları
 const roller = {
-    tr: ["Siber Güvenlik", "Makine Öğrenmesi", "Görüntü İşleme", "Web Geliştirme"],
-    en: ["Cyber Security", "Machine Learning", "Image Processing", "Web Development"]
+    tr: ["Yapay Zekâ", "Görüntü İşleme", "Web Geliştirme", "Siber Güvenlik"],
+    en: ["Artificial Intelligence", "Image Processing", "Web Development", "Cyber Security"]
 };
 
 // Tarayıcı depolaması (gizli sekmede hata verebilir, bu yüzden try/catch)
